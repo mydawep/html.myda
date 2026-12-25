@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background-color: #172554;
+    padding: 20px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+.home {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 10%;
+}
+
+.home-content {
+    max-width: 500px;
+}
+
+.home-content h3 {
+    font-size: 22px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    color: #2563eb;
+    margin: 10px 0;
+}
+
+.home-content h2 {
+    font-size: 28px;
+}
+
+.home-content p {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #172554;
+}
+
+/* Profile Image */
+.profile img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 70px 15%;
+    background-color: white;
+}
+
+.about h1,
+.skills h1,
+.contact h1 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+/* Skills */
+.skills {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: white;
+    padding: 25px 45px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #ddd;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 70px 10%;
+    background-color: white;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Your Name</h1>
+            <h2>Web Developer</h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I am learning HTML and CSS to build beautiful websites.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="profile">
+            <img src="./myda123.jpg" alt="My Profile">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h1>About Me</h1>
+
+        <p>
+            My name is Your Name. I am a student who is interested
+            in technology and web development. I enjoy learning
+            new skills and creating websites.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h1>My Skills</h1>
+
+        <div class="skill-list">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Java</div>
+            <div class="skill">Python</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h1>Contact Me</h1>
+
+        <p>Email: yourname@gmail.com</p>
+        <p>Phone: 012 345 678</p>
+        <p>Location: Cambodia</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
